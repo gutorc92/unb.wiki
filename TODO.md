@@ -9,11 +9,12 @@ As disciplinas que estou cursando:
 1. DIAC
  * Aprender DIAC, muita dificuldade em entender o que a professora fala.
 2. DAS
-* Nenhuma atividade por enquanto.
+ * Nenhuma atividade por enquanto.
 3. GPP
-
+ * Escrever documento de abertura do projeto.
+ * Asisitir vídeos
 4. IHC
-* Resenha Filme
+ * Resenha Filme
 5. FSO
  * [Trabalho 1](https://github.com/gutorc92/fso/blob/master/trabalho1/trabalho_01.pdf)
 	
