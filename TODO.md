@@ -9,7 +9,7 @@ As disciplinas que estou cursando:
 1. DIAC
  * Aprender DIAC, muita dificuldade em entender o que a professora fala.
 2. DAS
- * Nenhuma atividade por enquanto.
+ * Instalar ambiente requerido pelo professor
 3. GPP
  * Escrever documento de abertura do projeto.
  * Asisitir vídeos
