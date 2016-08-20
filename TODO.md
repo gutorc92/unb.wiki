@@ -17,7 +17,6 @@ As disciplinas que estou cursando:
  * Resenha Filme
 5. FSO
  * [Trabalho 1](https://github.com/gutorc92/fso/blob/master/trabalho1/trabalho_01.pdf)
-  *Questões
    * [ ] Questão 1
    * [x] Questão 2
 
