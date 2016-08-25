@@ -10,6 +10,9 @@ As disciplinas que estou cursando:
  * Aprender DIAC, muita dificuldade em entender o que a professora fala.
 2. DAS
  * Instalar ambiente requerido pelo professor
+  * [x] OpenCV
+  * [] Coffe
+
 3. GPP
  * Escrever documento de abertura do projeto.
  * Asisitir vídeos
