@@ -14,7 +14,7 @@ As disciplinas que estou cursando:
  * Escrever documento de abertura do projeto.
  * Asisitir vídeos
 4. IHC
- * Resenha Filme
+ * [x] [Resenha Filme](https://github.com/gutorc92/unb/blob/master/ihc/filme/content.tex)
 5. FSO
  * [Trabalho 1](https://github.com/gutorc92/fso/blob/master/trabalho1/trabalho_01.pdf)
    * [ ] Questão 1
